@@ -1,0 +1,34 @@
+name: example_app
+description: >
+  Example application for the flutter_ui_engine library.
+  Demonstrates all widgets, the interactive playground, and example JSON layouts.
+  Use this as a reference when integrating flutter_ui_engine into your own project.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # ── flutter_ui_engine via local path ──────────────────────────────────────
+  # In your own project, replace this with:
+  #   flutter_ui_engine:
+  #     git:
+  #       url: https://github.com/yourname/flutter_ui_engine.git
+  #       ref: main
+  # or, once published to pub.dev:
+  #   flutter_ui_engine: ^1.0.0
+  # ─────────────────────────────────────────────────────────────────────────
+  flutter_ui_engine:
+    path: ../flutter_ui_engine
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
